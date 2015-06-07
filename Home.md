@@ -85,7 +85,9 @@ os  design  and  add  it  in  Model.
 References:
 ----------
 Kindly   refer   Jemin Information Technology  for  more details
-at  June 2015.
+at  JAN 2016. since  we  are    adding   150  Advantages  for  JDollar  Technology;  making
+Jdollar   Most  Popular  and  Most  Advanced.
+So  Jdollar, JOS  are  Released   at  Jan  2016 
 
 
 
